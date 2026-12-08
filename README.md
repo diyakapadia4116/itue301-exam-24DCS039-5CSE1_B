@@ -49,7 +49,6 @@ awdf/
 │   ├── package.json
 │   └── vite.config.js
 ├── .gitignore
-├── MediSlot_Project_Documentation.docx
 └── README.md
 ```
 
